@@ -14,11 +14,13 @@ Browse our complete collections of ReproNim webinar [videos](https://www.youtube
 
 ### Friday, December 4, 2026 at 2pm ET
 
-ReproNim/INCF Fellowship alum [Steven Meisler](https://www.pennlinc.io/team/steven-meisler) (University Pennsylvania)is our featured speaker this month.
+ReproNim/INCF Fellowship alum [Steven Meisler](https://www.stevenmeisler.com/) (University Pennsylvania)is our featured speaker this month. Steven is currently a postdoctoral fellow ([Penn Lifespan Informatics and Neuroimaging Center](https://www.pennlinc.io/team/steven-meisler)), and a current recipient of an NIH K9/R00 award to study thalamocortical development in early childhood. Much of his current neuroimaging work focuses on white matter in the developing brain, building upon his background in multimodal neuroimaging (including dMRI, fMRI) and cognition, as well as bioengineering expertise. He has an uncommon focus to understand white matter in the context of both typical and atypical brain development, cognition and mental health, and is coupling neuroimaging with longitudinal modeling, large-scale datasets and neuroinformatics.
 
-Presentation Title: To be announced
+Presentation Title: “Highly replicable multisite patterns of adolescent white matter maturation.” 
 
 [Webinar Registration](https://umassmed.zoom.us/meeting/register/mhxcAm_7R_msH3__kO0Lgg)
+
+Video Presentation and Slides will be made available as soon as possible following the presentation.
 
 
 ## Webinar presentations to date
